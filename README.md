@@ -5,4 +5,5 @@ Bilgisayar mühendisliği eğitimim boyunca öğrendiğim yeni konuları, araşt
 ## Notlar
 
 | Tarih | Konu | Not dosyası |
-|---|---|---|
+| --- | --- | --- |
+|19.12.2026|ROS 2 Humble|[Notu görüntüle](ros2/ros2-humble.md)|
